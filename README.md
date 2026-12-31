@@ -14,6 +14,8 @@ Building **production-ready AI systems and AI evaluation frameworks**. Conductin
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=4000&pause=1000&color=00FF66&center=true&vCenter=true&width=650&lines=Continuous+AI+Evaluation+%26+Drift+Detection;Retrieval-Augmented+Generation;LLM+Evaluation+%26+Fine-Tuning;Vector+Search+%26+Hybrid+Retrieval;Explainable+AI+%2F+Production+MLOps;Reinforcement+Learning+Research;Game+AI" alt="Typing SVG" />
 </p>
 
+[![AI-Atlas](https://getaiatlas.com/api/badge/Red1-Rahman)](https://getaiatlas.com/u/Red1-Rahman)
+
 ---
 
 ## Featured Projects
